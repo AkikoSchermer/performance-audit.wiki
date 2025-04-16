@@ -28,6 +28,14 @@ De afbeelding kost veel tijd om te laden
 * De afbeeldingen omzetten naar AVIF of WebP. Hierdoor worden ze verkleind en sneller ingeladen
 * Geef afbeeldingen een vaste breedte en hoogte om onverwachte verschuivingen in de layout te voorkomen.
 
+### Voorbeeld code:
+
+<picture>
+  <source srcset="afbeelding.avif" type="image/avif">
+  <source srcset="afbeelding.webp" type="image/webp">
+  <img src="afbeelding.jpg" alt="Beschrijving van de afbeelding" width="600" height="400">
+</picture>
+
 ### Afbeeldingen 
 
 <img width="1198" alt="Afbeeldingen ( mobile )" src="https://github.com/user-attachments/assets/7c3dbe43-72cf-47f0-a1cc-966e6f59860f" />
@@ -50,7 +58,6 @@ De tekst en ongebruikte ruimte in HTML,CSS,JS,JSON bestanden zorgen ervoor dat d
 
 ### Oplossing
 Je kunt de tekst compressie (Gzip of Brotli) aanzetten zodat het bestand verkleind word. Hiervoor kun je een npm pakket compression installeren.
-
 
 <img width="1186" alt="Tekst compressie mobile" src="https://github.com/user-attachments/assets/4240bcc4-3a3e-4f65-a853-9116c069318f" />
 
