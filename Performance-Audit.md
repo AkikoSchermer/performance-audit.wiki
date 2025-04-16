@@ -36,6 +36,7 @@ De afbeelding kost veel tijd om te laden
   <img src="afbeelding.jpg" alt="Beschrijving van de afbeelding" width="600" height="400">
 </picture>
 
+
 ### Afbeeldingen 
 
 <img width="1198" alt="Afbeeldingen ( mobile )" src="https://github.com/user-attachments/assets/7c3dbe43-72cf-47f0-a1cc-966e6f59860f" />
