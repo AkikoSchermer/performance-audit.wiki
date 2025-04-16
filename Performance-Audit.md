@@ -30,12 +30,7 @@ De afbeelding kost veel tijd om te laden
 
 ### Voorbeeld code:
 
-<picture>
-  <source srcset="afbeelding.avif" type="image/avif">
-  <source srcset="afbeelding.webp" type="image/webp">
-  <img src="afbeelding.jpg" alt="Beschrijving van de afbeelding" width="600" height="400">
-</picture>
-
+Gebruik de <picture>-tag om meerdere afbeeldingsformaten aan te bieden, zoals AVIF en WebP, met een <img>-tag als fallback voor oudere browsers.
 
 ### Afbeeldingen 
 
@@ -58,7 +53,12 @@ Als sommige afbeeldingen nog niet direct zichtbaar zijn, kun je hiervoor lazy lo
 De tekst en ongebruikte ruimte in HTML,CSS,JS,JSON bestanden zorgen ervoor dat de bestanden te groot zijn.
 
 ### Oplossing
-Je kunt de tekst compressie (Gzip of Brotli) aanzetten zodat het bestand verkleind word. Hiervoor kun je een npm pakket compression installeren.
+Je kunt de tekst compressie (Gzip & Brotli) aanzetten zodat het bestand verkleind word. Hiervoor kun je een npm pakket compression installeren.
+
+Voordelen van Gzip het word goed ondersteund ook in de oudere browsers. 
+Brotli word goed ondersteund door de moderne browsers en is iets krachtiger dan Gzip.
+
+Gebruik beiden zodat je ook een fallback hebt.
 
 <img width="1186" alt="Tekst compressie mobile" src="https://github.com/user-attachments/assets/4240bcc4-3a3e-4f65-a853-9116c069318f" />
 
