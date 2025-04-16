@@ -62,5 +62,14 @@ Gebruik beiden zodat je ook een fallback hebt.
 
 <img width="1186" alt="Tekst compressie mobile" src="https://github.com/user-attachments/assets/4240bcc4-3a3e-4f65-a853-9116c069318f" />
 
+### Verwijder bronnen die weergave blokkeren
 
+Probleem
 
+<img width="1176" alt="Verwijder bronnen" src="https://github.com/user-attachments/assets/df91c091-8ccd-4a06-a360-93af7a8eba68" />
+
+Oplossingen
+
+Deze code zorgt ervoor dat javascript later ingeladen word nadat HTML ingeladen is. 
+
+script src="script.js" defer script
