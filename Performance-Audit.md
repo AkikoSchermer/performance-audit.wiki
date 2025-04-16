@@ -65,6 +65,7 @@ Gebruik beiden zodat je ook een fallback hebt.
 ### Verwijder bronnen die weergave blokkeren
 
 Probleem
+Sommige bestanden (zoals CSS of JavaScript) vertragen het tonen van de pagina aan je bezoekers.
 
 <img width="1176" alt="Verwijder bronnen" src="https://github.com/user-attachments/assets/df91c091-8ccd-4a06-a360-93af7a8eba68" />
 
