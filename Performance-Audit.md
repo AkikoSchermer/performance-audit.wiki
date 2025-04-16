@@ -46,10 +46,11 @@ Als sommige afbeeldingen nog niet direct zichtbaar zijn, kun je hiervoor lazy lo
 ### Zet de tekst compressie aan
 
 ### Probleem
-Er is te veel ruimte aan tekst wat in HTML/CSS/JS zit. 
+De tekst en ongebruikte ruimte in HTML,CSS,JS,JSON bestanden zorgen ervoor dat de bestanden te groot zijn.
 
 ### Oplossing
-Je kunt de tekst compressie (Gzip of Brotli) aanzetten zodat het bestand verkleind word.
+Je kunt de tekst compressie (Gzip of Brotli) aanzetten zodat het bestand verkleind word. Hiervoor kun je een npm pakket compression installeren.
+
 
 <img width="1186" alt="Tekst compressie mobile" src="https://github.com/user-attachments/assets/4240bcc4-3a3e-4f65-a853-9116c069318f" />
 
