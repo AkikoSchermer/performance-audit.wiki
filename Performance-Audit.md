@@ -30,7 +30,7 @@ De afbeelding kost veel tijd om te laden
 
 ### Voorbeeld code:
 
-Gebruik de <picture>-tag om meerdere afbeeldingsformaten aan te bieden, zoals AVIF en WebP, met een <img>-tag als fallback voor oudere browsers.
+Gebruik de picture tag om meerdere afbeeldingsformaten aan te bieden, zoals AVIF en WebP, met een <img>-tag als fallback voor oudere browsers.
 
 ### Afbeeldingen 
 
